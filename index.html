@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MKC Biotherapeutics - Harnessing Biology, Healing Lives</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2d9a9e;
+  --primary-dark: #1f7a7e;
+  --primary-light: #e8f5f3;
+  --primary-lighter: #f0f9f8;
+  --accent: #3db5a8;
+  --text-dark: #2c3e50;
+  --text-gray: #5a6c7d;
+  --text-light: #7f8c9b;
+  --white: #ffffff;
+  --border: #e0e8e7;
+  --shadow: 0 2px 12px rgba(45, 154, 158, 0.08);
+  --shadow-lg: 0 4px 24px rgba(45, 154, 158, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background: var(--white);
+}
+
+/* Top Bar */
+.top-bar {
+  background: var(--primary);
+  color: var(--white);
+  padding: 8px 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.top-bar a {
+  color: var(--white);
+  text-decoration: none;
+  opacity: 0.95;
+}
+
+.top-bar a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.top-bar span {
+  margin: 0 12px;
+  opacity: 0.5;
+}
+
+/* Header */
+.header {
+  background: var(--white);
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+  transition: all 0.3s;
+}
+
+.header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 52px;
+  height: 52px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon svg {
+  width: 52px;
+  height: 52px;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-text .brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  line-height: 1.1;
+}
+
+.logo-text .brand span {
+  color: var(--primary);
+}
+
+.logo-text .tagline {
+  font-size: 9px;
+  color: var(--text-light);
+  letter-spacing: 0.5px;
+  font-weight: 400;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--primary);
+}
+
+.nav a.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--primary);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001;
+}
+
+.hamburger span {
+  width: 24px;
+  height: 2.5px;
+  background: var(--text-dark);
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #e8f5f3 0%, #d4ede9 50%, #e0f0ee 100%);
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(45,154,158,0.06) 0%, transparent 50%),
+              radial-gradient(circle at 80% 30%, rgba(45,154,158,0.04) 0%, transparent 40%);
+}
+
+.hero-dots {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.15;
+  background-image: radial-gradient(circle, var(--primary) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.hero-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--primary-dark);
+  margin-bottom: 20px;
+}
+
+.hero-content h1 em {
+  font-style: normal;
+  color: var(--primary);
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: var(--text-gray);
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+.hero-image {
+  flex: 0 0 420px;
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+/* Sections */
+.section {
+  padding: 80px 0;
+}
+
+.section-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.section-badge {
+  display: inline-block;
+  padding: 4px 16px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--primary-dark);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.section-title em {
+  font-style: normal;
+  color: var(--primary);
+}
+
+.section-subtitle {
+  font-size: 15px;
+  color: var(--text-gray);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+/* Two Column Layout */
+.two-col {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.two-col.reverse {
+  flex-direction: row-reverse;
+}
+
+.two-col .col-text {
+  flex: 1;
+}
+
+.two-col .col-image {
+  flex: 0 0 420px;
+  position: relative;
+}
+
+/* Circular Image Frame */
+.circle-frame {
+  position: relative;
+  width: 380px;
+  height: 380px;
+  margin: 0 auto;
+}
+
+.circle-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.circle-ring {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: -15px;
+  bottom: -15px;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.circle-ring-2 {
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  right: -30px;
+  bottom: -30px;
+  border: 1.5px dashed var(--primary);
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 1;
+}
+
+.circle-dots {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.circle-dots .dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+  opacity: 0.3;
+}
+
+/* Key Points */
+.key-points h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 12px;
+}
+
+.key-points ul {
+  list-style: none;
+  padding: 0;
+}
+
+.key-points ul li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--text-gray);
+  position: relative;
+  padding-left: 18px;
+}
+
+.key-points ul li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.highlight-box {
+  background: var(--primary-light);
+  border-left: 3px solid var(--primary);
+  padding: 16px 20px;
+  margin-top: 20px;
+  border-radius: 0 8px 8px 0;
+}
+
+.highlight-box p {
+  font-size: 14px;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.highlight-box .ref {
+  font-size: 12px;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+/* Cards Grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.info-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.info-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--primary);
+  display: inline-block;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-card ul li {
+  padding: 5px 0;
+  font-size: 13.5px;
+  color: var(--text-gray);
+  position: relative;
+  padding-left: 16px;
+}
+
+.info-card ul li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Partnering Section */
+.partnering-section {
+  background: linear-gradient(180deg, #f0f9f8 0%, var(--white) 100%);
+  text-align: center;
+}
+
+.partnering-section .section-inner {
+  text-align: center;
+}
+
+.partnering-section .section-title {
+  text-align: center;
+}
+
+.focus-label {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin: 32px 0 24px;
+}
+
+.partner-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.partner-card {
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.partner-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.partner-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.partner-card .card-body {
+  padding: 20px;
+}
+
+.partner-card p {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* About Section */
+.about-section {
+  background: linear-gradient(135deg, #e8f5f3 0%, #f0f9f8 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-section::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  opacity: 0.1;
+}
+
+.about-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 10px;
+  margin-top: 24px;
+}
+
+.about-content h3:first-of-type {
+  margin-top: 0;
+}
+
+.about-content p {
+  font-size: 14px;
+  color: var(--text-gray);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.about-image-wrapper {
+  position: relative;
+  padding: 20px;
+}
+
+.about-image-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80%;
+  height: 80%;
+  border: 3px solid var(--primary);
+  border-radius: 12px;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.about-image-wrapper img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  z-index: 1;
+}
+
+/* Leadership Section */
+.leadership-section {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.leadership-section .section-inner {
+  text-align: center;
+}
+
+.leadership-section .section-title {
+  text-align: center;
+  font-size: 32px;
+}
+
+.leadership-desc {
+  font-size: 14px;
+  color: var(--text-gray);
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+}
+
+.sub-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 40px 0 24px;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.leader-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.leader-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.leader-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d4ede9, #b8ddd8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.leader-avatar i {
+  font-size: 28px;
+  color: var(--primary);
+}
+
+.leader-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.leader-info .role {
+  font-size: 11px;
+  color: var(--text-light);
+  background: var(--primary-light);
+  padding: 4px 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 4px;
+  max-width: 100%;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.leader-info .name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.leader-linkedin {
+  width: 32px;
+  height: 32px;
+  background: #0077b5;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 16px;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: background 0.3s;
+}
+
+.leader-linkedin:hover {
+  background: #005a8c;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+  color: var(--white);
+  padding: 60px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer-logo svg {
+  width: 44px;
+  height: 44px;
+}
+
+.footer-logo .brand {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.footer-logo .brand span {
+  color: #a8e6cf;
+}
+
+.footer-logo .tagline {
+  font-size: 9px;
+  opacity: 0.7;
+  letter-spacing: 0.5px;
+}
+
+.footer h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #a8e6cf;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer ul li a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer ul li a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.footer-contact a {
+  color: rgba(255,255,255,0.9);
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding: 20px 40px;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-inner {
+    gap: 40px;
+  }
+  .hero-content h1 {
+    font-size: 38px;
+  }
+  .two-col {
+    gap: 40px;
+  }
+  .partner-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .leadership-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .footer-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: var(--white);
+    flex-direction: column;
+    padding: 80px 32px 32px;
+    gap: 24px;
+    box-shadow: -4px 0 24px rgba(0,0,0,0.1);
+    transition: right 0.3s ease;
+    z-index: 999;
+  }
+
+  .nav.active {
+    right: 0;
+  }
+
+  .nav a {
+    font-size: 16px;
+    width: 100%;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 998;
+  }
+
+  .nav-overlay.active {
+    display: block;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    margin: 0 auto;
+  }
+
+  .hero-image {
+    flex: none;
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .section-inner {
+    padding: 0 20px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .two-col,
+  .two-col.reverse {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .two-col .col-image {
+    flex: none;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .circle-frame {
+    width: 300px;
+    height: 300px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .leadership-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .top-bar {
+    font-size: 11px;
+  }
+
+  .header-inner {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .circle-frame {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Pipeline image wrapper */
+.pipeline-image-wrapper {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.pipeline-image-wrapper img {
+  width: 100%;
+  display: block;
+}
+
+/* Dotted pattern decoration */
+.dot-pattern {
+  position: absolute;
+  opacity: 0.1;
+}
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <a href="mailto:info@mkcbiotherapeutics.com">info@mkcbiotherapeutics.com</a>
+  <span>|</span>
+  <a href="mailto:info@mkcbiotherapeutics.com">info@mkcbiotherapeutics.com</a>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="26" cy="26" r="24" stroke="#2d9a9e" stroke-width="2" stroke-dasharray="4 3"/>
+          <circle cx="26" cy="26" r="18" stroke="#2d9a9e" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.6"/>
+          <circle cx="26" cy="26" r="12" stroke="#2d9a9e" stroke-width="1.5" opacity="0.4"/>
+          <text x="26" y="29" text-anchor="middle" font-size="10" font-weight="700" fill="#1f7a7e" font-family="Inter">MKC</text>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <div class="brand">MKC <span>Biotherapeutics</span></div>
+        <div class="tagline">Harnessing Biology, Healing Lives</div>
+      </div>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#overview" class="active">Overview</a>
+      <a href="#technology">Technology</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#partnering">Partnering</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div class="hero-content fade-in">
+      <h1>MKC Biotherapeutics<br><em>Harnessing Biology,<br>Healing Lives.</em></h1>
+      <p>Delivering safe, accessible therapies to stop disease progression, repair tissue, and improve lives</p>
+    </div>
+    <div class="hero-image fade-in">
+      <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/169d32ad1-a4ed-4cdf-bdae-6f8cabe47820.png" alt="StemOne Stem Cell Therapy">
+    </div>
+  </div>
+</section>
+
+<!-- Overview Section -->
+<section class="section" id="overview">
+  <div class="section-inner">
+    <div class="two-col">
+      <div class="col-text fade-in">
+        <div class="section-badge">OVERVIEW</div>
+        <h2 class="section-title">Disease-Modifying Therapy for Knee <em>Osteoarthritis</em></h2>
+        <p class="section-subtitle">Delivering safe, accessible therapies to stop disease progression, repair tissue, and improve lives</p>
+        <div class="key-points">
+          <h4>Key Value Highlights</h4>
+          <ul>
+            <li>Single intra-articular injection</li>
+            <li>Durable outcomes with durable multi-year benefit</li>
+            <li>Non-surgical, outpatient procedure</li>
+            <li>Potential for disease modifying benefits leading to delay or avoidance of joint replacement</li>
+            <li>Scalable manufacturing with low cost of goods and pharmaceutical-like margins</li>
+          </ul>
+        </div>
+        <div class="highlight-box">
+          <p><strong>Top-Line Clinical Highlight</strong></p>
+          <p>~70% reduction in WOMAC pain with durability up to 2 years (single administration) –</p>
+          <p class="ref">(Ref: Osteoarthritis and Cartilage Open, 2026;8(1):100723)</p>
+        </div>
+      </div>
+      <div class="col-image fade-in">
+        <div class="circle-frame">
+          <div class="circle-ring"></div>
+          <div class="circle-ring-2"></div>
+          <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/115b7d1ea-7c6c-4e70-b909-b5689499a5b7.png" alt="Knee Examination">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Technology Section -->
+<section class="section" style="background: linear-gradient(180deg, #f0f9f8 0%, #ffffff 100%);">
+  <div class="section-inner">
+    <div class="two-col reverse">
+      <div class="col-text fade-in">
+        <div class="section-badge">TECHNOLOGY</div>
+        <h2 class="section-title">A Scalable, Off-the-Shelf Cell Therapy <em>Platform</em></h2>
+        <p class="section-subtitle">MKC is advancing a proprietary, clinically and commercially validated, allogeneic MSC-based platform to develop safe and efficacious therapeutics with improved consistency, scalability, and manufacturability.</p>
+        <div class="key-points">
+          <h4>Key Points</h4>
+          <ul>
+            <li>Allogeneic, off-the-shelf therapy</li>
+            <li>Proprietary donor pooling approach to enhance consistency and potency</li>
+            <li>Industrialized, scalable manufacturing process</li>
+            <li>Designed for reproducibility across batches</li>
+            <li>Optimized for low cost of goods and pharmaceutical margins</li>
+            <li>Platform derived products commercially marketed (ex-US) across multiple indications</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-image fade-in">
+        <div class="circle-frame">
+          <div class="circle-ring"></div>
+          <div class="circle-ring-2"></div>
+          <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/13cb50dd3-d368-44dc-869a-12cd3e8f3cd2.png" alt="Cell Therapy Lab">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pipeline Section -->
+<section class="section" id="pipeline">
+  <div class="section-inner">
+    <div class="two-col fade-in" style="margin-bottom: 40px;">
+      <div class="col-text">
+        <div class="section-badge">PIPELINE</div>
+        <h2 class="section-title">A New Approach to Treating Knee <em>Osteoarthritis</em></h2>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--primary-dark); margin: 16px 0 8px;">Knee Osteoarthritis</h3>
+        <p class="section-subtitle">MKC is developing a potentially disease-modifying therapy to deliver significant and durable improvements in symptomatic pain, with potential to affect function and joint structure, for patients with knee osteoarthritis who experience inadequate or short-lived benefit from existing treatments and are not yet candidates for surgery.</p>
+      </div>
+      <div class="col-image">
+        <div class="pipeline-image-wrapper">
+          <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/1979d4d4a-8ee1-4e21-a141-3189b0095be2.png" alt="Knee OA Treatment">
+        </div>
+      </div>
+    </div>
+    <div class="cards-grid fade-in">
+      <div class="info-card">
+        <h3>Clinical Highlights</h3>
+        <ul>
+          <li>~70% reduction in WOMAC pain durable at least for 2 years post-treatment</li>
+          <li>Improvements in stiffness and mobility</li>
+          <li>MRI evidence of cartilage stabilization</li>
+          <li>Favorable safety and tolerability profile</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Market Context</h3>
+        <ul>
+          <li>~32M U.S. adults with osteoarthritis</li>
+          <li>~20M symptomatic knee OA patients in the U.S.</li>
+          <li>Existing therapies provide temporary relief (~3–6 months)</li>
+          <li>No current therapies address underlying disease progression</li>
+          <li>~$2B+ projected peak annual U.S. revenue opportunity</li>
+          <li>Strong rationale for premium pricing with durable benefit</li>
+        </ul>
+        <p style="font-size: 12px; color: var(--text-light); margin-top: 12px; font-style: italic;">Include link to 2-year clinical dataset/publication:<br>(Ref: Osteoarthritis and Cartilage Open, 2026;8(1):100723)</p>
+      </div>
+      <div class="info-card">
+        <h3>Additional Programs</h3>
+        <ul>
+          <li>Exploring additional clinical indications (undisclosed)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Partnering Section -->
+<section class="section partnering-section" id="partnering">
+  <div class="section-inner">
+    <div class="section-badge">PARTNERING</div>
+    <h2 class="section-title">Partnering <em>Opportunities</em></h2>
+    <p class="section-subtitle" style="max-width: 700px; margin: 0 auto;">MKC is open to strategic partnerships to advance development, expand clinical applications, and accelerate commercialization of its platform.</p>
+    <div class="focus-label">Focus Areas</div>
+    <div class="partner-cards fade-in">
+      <div class="partner-card">
+        <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/1cc8c8737-b3c3-406b-844b-3855412c5388.png" alt="Clinical Development">
+        <div class="card-body">
+          <p>Clinical development collaborations</p>
+        </div>
+      </div>
+      <div class="partner-card">
+        <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/1d0dc86a8-c58f-4c29-a4b9-5b6279ea7632.png" alt="Strategic Licensing">
+        <div class="card-body">
+          <p>Strategic licensing opportunities</p>
+        </div>
+      </div>
+      <div class="partner-card">
+        <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/18d6af5ed-9d2d-4301-8583-fb4461324eab.png" alt="Manufacturing">
+        <div class="card-body">
+          <p>Manufacturing and commercialization partnerships</p>
+        </div>
+      </div>
+      <div class="partner-card">
+        <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/1883ae94a-9549-4903-b125-7500a3658e05.png" alt="Geographic Expansion">
+        <div class="card-body">
+          <p>Geographic expansion partnerships</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="section about-section" id="about">
+  <div class="section-inner">
+    <div class="two-col">
+      <div class="col-text fade-in">
+        <div class="section-badge">ABOUT</div>
+        <h2 class="section-title">Company <em>Overview</em></h2>
+        <div class="about-content">
+          <h3>About MKC Biotherapeutics</h3>
+          <p>MKC is a biotechnology company focused on developing disease-modifying cell therapies targeting large, underserved indications in musculoskeletal and inflammatory diseases.</p>
+          <h3>Vision and Mission</h3>
+          <p>Harnessing biology to develop accessible, cost-effective, disease-modifying cell therapies that halt progression, repair damage, and restore function—enabling healthier, more active lives for patients worldwide.</p>
+        </div>
+      </div>
+      <div class="col-image fade-in">
+        <div class="about-image-wrapper">
+          <img src="https://image.qwenlm.ai/public_source/6612e272-684f-416d-a440-d7486ce4f204/1268ac1b5-6840-4aa8-b06f-64ebe08ae4b0.png" alt="MKC Office">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Leadership Section -->
+<section class="leadership-section">
+  <div class="section-inner">
+    <h2 class="section-title">Experienced Leadership and <em>Strategic Partners</em></h2>
+    <p class="leadership-desc">MKC is led by a team with deep experience across cell therapy development, regulatory strategy, and manufacturing, supported by leading strategic stakeholders</p>
+
+    <h3 class="sub-heading">Leadership</h3>
+    <div class="leadership-grid fade-in">
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">PhD – CEO</div>
+          <div class="name">Madhusudan V. Peshwa</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MD, MFM (Hons) – Clinical Affairs</div>
+          <div class="name">Gurdyal Kalsi</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MT (ASCP) – Technical Operations & Quality</div>
+          <div class="name">Michael Kuo</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">PhD – Regulatory Affairs</div>
+          <div class="name">Michael Mendicino</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">Finance & Investor Relations</div>
+          <div class="name">Kunal Bhatia</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Board of Directors</h3>
+    <div class="leadership-grid fade-in">
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MBA – Chairman & CEO, Kemwell</div>
+          <div class="name">Anurag Bagaria</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MD – Global CMO, Cipla</div>
+          <div class="name">Jaideep Gogtay</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MS – CEO, Stempedics</div>
+          <div class="name">Manohar Balu Narasimhan</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MBBS, FRA – Chairman, Manipal Education & Medical Group (MEMG)</div>
+          <div class="name">Ranjan Pai</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">PhD – CEO, MKC Biotherapeutics</div>
+          <div class="name">Madhusudan V. Peshwa</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MS – Head of Corporate Development, Cipla North America</div>
+          <div class="name">Venkatanarasimha Reddy</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar"><i class="fas fa-user"></i></div>
+        <div class="leader-info">
+          <div class="role">MD – Chair, Sports Medicine, RUSH; Team Physician (White Sox & Bulls)</div>
+          <div class="name">Nikhil N. Verma</div>
+        </div>
+        <a href="#" class="leader-linkedin"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">
+        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="26" cy="26" r="24" stroke="#a8e6cf" stroke-width="2" stroke-dasharray="4 3"/>
+          <circle cx="26" cy="26" r="18" stroke="#a8e6cf" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.6"/>
+          <circle cx="26" cy="26" r="12" stroke="#a8e6cf" stroke-width="1.5" opacity="0.4"/>
+          <text x="26" y="29" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" font-family="Inter">MKC</text>
+        </svg>
+        <div>
+          <div class="brand">MKC <span>Biotherapeutics</span></div>
+          <div class="tagline">Harnessing Biology, Healing Lives</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#partnering">Partnering</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Quick links</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Condition</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><a href="mailto:info@mkcbiotherapeutics.com">info@mkcbiotherapeutics.com</a></p>
+      <p><a href="mailto:hr@mkcbiotherapeutics.com">hr@mkcbiotherapeutics.com</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Designed & Developed by Chipsy IT Service Pvt. Ltd.
+  </div>
+</footer>
+
+<script>
+// Hamburger Menu
+const hamburger = document.getElementById('hamburger');
+const mainNav = document.getElementById('mainNav');
+const navOverlay = document.getElementById('navOverlay');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mainNav.classList.toggle('active');
+  navOverlay.classList.toggle('active');
+  document.body.style.overflow = mainNav.classList.contains('active') ? 'hidden' : '';
+});
+
+navOverlay.addEventListener('click', () => {
+  hamburger.classList.remove('active');
+  mainNav.classList.remove('active');
+  navOverlay.classList.remove('active');
+  document.body.style.overflow = '';
+});
+
+// Close menu on link click
+document.querySelectorAll('.nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    mainNav.classList.remove('active');
+    navOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+  });
+});
+
+// Active nav link on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 100;
+    if (pageYOffset >= sectionTop) {
+      current = section.getAttribute('id');
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === '#' + current) {
+      link.classList.add('active');
+    }
+  });
+
+  // Header shadow on scroll
+  const header = document.getElementById('header');
+  if (window.scrollY > 50) {
+    header.style.boxShadow = '0 2px 12px rgba(0,0,0,0.1)';
+  } else {
+    header.style.boxShadow = '0 1px 8px rgba(0,0,0,0.06)';
+  }
+});
+
+// Fade-in animation on scroll
+const fadeElements = document.querySelectorAll('.fade-in');
+
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, observerOptions);
+
+fadeElements.forEach(el => observer.observe(el));
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      const headerHeight = document.getElementById('header').offsetHeight;
+      const targetPosition = target.offsetTop - headerHeight;
+      window.scrollTo({
+        top: targetPosition,
+        behavior: 'smooth'
+      });
+    }
+  });
+});
+</script>
+</body>
+</html>
+
